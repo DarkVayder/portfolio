@@ -41,7 +41,7 @@ const Work = () => (
             <p className="mt-2 text-muted">{project.summary}</p>
             <p className="mt-5 font-mono text-xs uppercase tracking-[0.14em] text-signal">{project.role}</p>
 
-            <ul className="mt-6 flex flex-wrap gap-2">
+            <ul className="mt-6 flex flex-wrap gap-2 empty:hidden">
               {project.links.map((link) => (
                 <li key={link.url}>
                   <a

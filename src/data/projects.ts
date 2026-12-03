@@ -65,7 +65,7 @@ export const PROJECTS: Project[] = [
       "Built the role-based views that decide what each member of an enterprise tenant can see and do.",
     ],
     stack: ["React", "React Native", "NativeWind", "TypeScript", "RBAC"],
-    links: [{ label: "venturedirection.com", url: "https://venturedirection.com" }],
+    links: [],
   },
   {
     slug: "sabitrack",

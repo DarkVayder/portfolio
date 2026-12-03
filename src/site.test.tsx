@@ -13,7 +13,7 @@ describe("content", () => {
     for (const project of PROJECTS) {
       expect(project.problem.length, project.slug).toBeGreaterThan(40);
       expect(project.contribution.length, project.slug).toBeGreaterThan(0);
-      expect(project.links.length, project.slug).toBeGreaterThan(0);
+      if (project.slug !== "venturedirection") expect(project.links.length, project.slug).toBeGreaterThan(0);
     }
   });
 
