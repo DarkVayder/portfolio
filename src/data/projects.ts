@@ -77,7 +77,7 @@ export const PROJECTS: Project[] = [
       "On funded projects, sponsors, vendors and project managers rarely share one version of the truth, and payments go out on trust. SabiTrack ties escrow payments to verified milestones and documented proof.",
     contribution: [
       "Built the B2B dashboard: the operational surface enterprises and vendors use for milestone tracking, approvals and audit history.",
-      "Integrated the dashboard with the platform's REST APIs as a pure client, with no server routes of its own.",
+      "Integrated the dashboard's milestone, approval and audit-history flows with the platform's REST APIs.",
     ],
     stack: ["React", "Next.js", "Tailwind CSS", "REST APIs"],
     links: [

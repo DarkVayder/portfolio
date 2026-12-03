@@ -26,7 +26,7 @@ export const EXPERIENCES: Experience[] = [
     company: "Mindgrid Technologies",
     highlights: [
       "Built the B2B dashboard for SabiTrack, an escrow-backed project management platform: the surface enterprises and vendors use for milestone tracking, approvals and audit history.",
-      "Integrated the dashboard with the platform's REST APIs as a pure client, with no server routes of its own.",
+      "Integrated the dashboard's milestone, approval and audit-history flows with the platform's REST APIs.",
     ],
     technologies: ["TypeScript", "Next.js", "React", "Tailwind CSS"],
   },
@@ -35,7 +35,7 @@ export const EXPERIENCES: Experience[] = [
     role: "Software Engineer",
     company: "SparkStrand",
     highlights: [
-      "Shipped three production products: TaxDone, a tax-filing platform in three languages; VentureDirection, a multi-tenant business platform; and the Nicely Polished storefront.",
+      "Shipped production products including TaxDone, a tax-filing platform in three languages; VentureDirection, a multi-tenant business platform; and the Nicely Polished storefront.",
       "Built a shared component layer used across web, React Native and desktop.",
       "Built the Nicely Polished storefront end to end for a UK retailer: catalogue, cart and checkout, multi-currency pricing and a loyalty points system.",
       "Partnered directly with design and backend to ship features end to end.",

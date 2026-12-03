@@ -10,7 +10,7 @@ export const PROFILE = {
   tagline:
     "Tax filing in Switzerland, escrow-backed property transactions in Nigeria, e-commerce checkout in the UK. I design and build features across the stack, from architecture to production, and stay with them after launch.",
   bio: [
-    "I'm a software engineer who ships things people actually use. Since 2022 that has meant the client app for a Swiss tax-filing platform, the operational dashboard for an escrow-backed project management tool, a real estate marketplace end to end, and the shared UI layer for a multi-tenant business platform spanning web, native and desktop.",
+    "I'm a software engineer who ships things people actually use. I have years of experience building and running production applications: the client app for a Swiss tax-filing platform, the operational dashboard for an escrow-backed project management tool, a real estate marketplace end to end, and the shared UI layer for a multi-tenant business platform spanning web, native and desktop.",
     "I work across the whole stack: React and Next.js on the client, Node.js and NestJS on the server, and the architecture that connects them. That means data models, API contracts, authentication and role boundaries, and payment and escrow flows. I care more about whether the thing holds up under real users than whether the demo looks good.",
   ],
   email: "mrabiu321@gmail.com",
@@ -26,12 +26,12 @@ export const PROFILE = {
 
 export type Fact = { value: string; label: string };
 
-/** Countable claims only. Every number here is traceable to a project in projects.ts. */
+/** Strengths, each traceable to a project in projects.ts. */
 export const FACTS: Fact[] = [
-  { value: "5", label: "production platforms shipped" },
-  { value: "3", label: "markets served: Switzerland, UK, Nigeria" },
-  { value: "3", label: "languages from one tax-filing codebase" },
-  { value: "3", label: "targets from one component layer: web, native, desktop" },
+  { value: "Live", label: "production applications used by real people" },
+  { value: "Fintech", label: "escrow, payments and identity checks" },
+  { value: "E2E", label: "ownership from architecture to production" },
+  { value: "AI", label: "assistants inside real products" },
 ];
 
 export type Principle = { title: string; body: string };

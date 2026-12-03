@@ -11,7 +11,7 @@ const Work = () => (
     index="01"
     eyebrow="Selected work"
     title="Products people actually use"
-    intro="Five live platforms. For each one: the problem it solves, and the part of it I built."
+    intro="Production applications in real use. For each one: the problem it solves, and the part of it I built."
     decor={
       <>
         <FloatShape kind="cube" size={84} depth={0.1} className="right-[4%] top-24 hidden lg:block" />

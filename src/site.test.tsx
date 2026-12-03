@@ -22,8 +22,8 @@ describe("content", () => {
     for (const url of urls) expect(url).toMatch(/^https:\/\//);
   });
 
-  it("keeps the headline count in step with the project list", () => {
-    expect(FACTS[0].value).toBe(String(PROJECTS.length));
+  it("keeps the headline facts free of project counts and start years", () => {
+    for (const fact of FACTS) expect(`${fact.value} ${fact.label}`).not.toMatch(/\b\d+\b|since/i);
   });
 
   it("never repeats an experience description", () => {

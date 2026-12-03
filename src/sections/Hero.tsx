@@ -75,7 +75,7 @@ const Hero = () => (
           className="hero-in flex flex-col-reverse gap-2 rounded-2xl border border-line bg-surface/70 p-5 backdrop-blur-sm sm:p-6"
         >
           <dt className="text-sm leading-snug text-muted">{fact.label}</dt>
-          <dd className="font-display text-4xl font-medium text-paper sm:text-5xl">
+          <dd className="font-display text-3xl font-medium text-paper sm:text-5xl">
             <CountUp value={fact.value} />
           </dd>
         </TiltCard>
